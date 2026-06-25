@@ -1,0 +1,6 @@
+# Request
+---
+# Response
+geometry_msgs/PoseStamped cube_red   # red = Tag1
+geometry_msgs/PoseStamped cube_blue  # blue = Tag10
+bool success                         # True only if seen both cubes

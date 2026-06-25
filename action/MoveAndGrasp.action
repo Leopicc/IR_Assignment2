@@ -1,0 +1,9 @@
+geometry_msgs/Point pos_iniziale
+geometry_msgs/Point pos_finale
+
+---
+bool success
+string message
+
+---
+string current_step

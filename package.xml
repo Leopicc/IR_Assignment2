@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>group11_assignment_2</name>
+  <version>0.0.0</version>
+  <description>Assignment 2 - UR5 Cube Swap</description>
+  <maintainer email="lorenzo.erba.1@studenti.unipd.it">Gruppo 11</maintainer>
+  <license>Apache-2.0</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <!-- Dipendenze C++ -->
+  <depend>rclcpp</depend>
+  <depend>rclcpp_action</depend>
+  <depend>moveit_ros_planning_interface</depend>
+  <depend>control_msgs</depend>
+
+  <!-- Dipendenze Python -->
+  <depend>rclpy</depend>
+
+  <!-- Messaggi comuni -->
+  <depend>geometry_msgs</depend>
+  <depend>action_msgs</depend>
+  <depend>std_srvs</depend>
+  <depend>tf2_ros</depend>
+
+  <!-- Generazione messaggi custom -->
+  <build_depend>rosidl_default_generators</build_depend>
+  <exec_depend>rosidl_default_runtime</exec_depend>
+  <member_of_group>rosidl_interface_packages</member_of_group>
+
+  <exec_depend>ir_launch</exec_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
